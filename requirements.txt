@@ -1,1 +1,4 @@
-#Test2
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
