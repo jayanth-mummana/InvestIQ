@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestIQ | Holdings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">InvestIQ</div>
+
+            <nav>
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="holdings.html" class="nav-link active">Holdings</a>
+                <a href="transactions.html" class="nav-link">Transactions</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <h1>My Holdings</h1>
+                    <p>View and monitor your current investments</p>
+                </div>
+            </header>
+
+            <!-- Holdings Summary -->
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <p>Total Holdings</p>
+                    <h2 id="holdings-count">0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Current Market Value</p>
+                    <h2 id="holdings-value">₹0.00</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Cost Basis</p>
+                    <h2 id="holdings-cost">₹0.00</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Unrealised P&amp;L</p>
+                    <h2 id="holdings-pnl">₹0.00</h2>
+                </div>
+
+            </section>
+
+            <!-- Holdings Table -->
+            <section class="content-card">
+
+                <div class="section-header">
+                    <h3>All Holdings</h3>
+
+                    <select id="asset-filter">
+                        <option value="ALL">All Asset Types</option>
+                        <option value="STOCK">Stocks</option>
+                        <option value="ETF">ETFs</option>
+                        <option value="MUTUAL_FUND">Mutual Funds</option>
+                        <option value="BOND">Bonds</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Asset</th>
+                                <th>Type</th>
+                                <th>Quantity</th>
+                                <th>Average Cost</th>
+                                <th>Current Price</th>
+                                <th>Market Value</th>
+                                <th>Unrealised P&amp;L</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="holdings-table">
+                            <tr>
+                                <td colspan="7">Loading holdings...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/holdings.js"></script>
+
+</body>
+</html>

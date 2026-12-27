@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestIQ | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">InvestIQ</div>
+
+            <nav>
+                <a href="index.html" class="nav-link active">Dashboard</a>
+                <a href="holdings.html" class="nav-link">Holdings</a>
+                <a href="transactions.html" class="nav-link">Transactions</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Overview of your investment portfolio</p>
+                </div>
+            </header>
+
+            <!-- Portfolio Summary -->
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <p>Current Portfolio Value</p>
+                    <h2 id="current-value">₹0.00</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Current Cost Basis</p>
+                    <h2 id="total-invested">₹0.00</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Realised P&amp;L</p>
+                    <h2 id="realized-pnl">₹0.00</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Unrealised P&amp;L</p>
+                    <h2 id="unrealized-pnl">₹0.00</h2>
+                </div>
+
+            </section>
+
+            <!-- Charts -->
+            <section class="charts-grid">
+
+                <div class="content-card">
+                    <h3>Portfolio Allocation</h3>
+                    <div class="chart-container">
+                        <canvas id="allocation-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h3>Invested vs Current Value</h3>
+                    <div class="chart-container">
+                        <canvas id="performance-chart"></canvas>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Recent Transactions -->
+            <section class="content-card">
+                <div class="section-header">
+                    <h3>Recent Transactions</h3>
+                    <a href="transactions.html">View All</a>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Asset</th>
+                                <th>Type</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recent-transactions">
+                            <tr>
+                                <td colspan="6">Loading transactions...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
